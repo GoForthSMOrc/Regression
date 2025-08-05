@@ -1,0 +1,3 @@
+﻿  NeuroMatrix.cpp
+C:\Users\Misha\source\repos\NeuroMatrix\NeuroMatrix\NeuroMatrix.cpp(100,12): warning C4101: NumberForDeterminant: неиспользованная локальная переменная
+  NeuroMatrix.vcxproj -> C:\Users\Misha\source\repos\NeuroMatrix\x64\Debug\NeuroMatrix.exe
